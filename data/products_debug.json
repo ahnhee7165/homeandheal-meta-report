@@ -88,7 +88,7 @@
    "samples": [
     {
      "date_start": "2026-11-27",
-     "product_id": "200, 쉬어 로코 데이베드 어린이 저상형 침대 프레임 (SS/K) - 주식회사 홈앤힐",
+     "product_id": "200, 쉬어 로코 데이베드 어린이 저상형 침대 프레임 (ss/k)",
      "actions": [
       {
        "action_type": "link_click",
@@ -210,7 +210,7 @@
     },
     {
      "date_start": "2026-11-27",
-     "product_id": "226, 쉬어 베로 2/4인 생활발수 모듈 가죽소파 - 주식회사 홈앤힐",
+     "product_id": "226, 쉬어 베로 2/4인 생활발수 모듈 가죽소파",
      "actions": [
       {
        "action_type": "link_click",
@@ -348,7 +348,7 @@
     },
     {
      "date_start": "2026-11-27",
-     "product_id": "265, ★연말결산★ 홈앤힐 로미 트윈 저상형 패밀리 침대 프레임 (SS+K) - 주식회사 홈앤힐",
+     "product_id": "265, ★연말결산★ 홈앤힐 로미 트윈 저상형 패밀리 침대 프레임 (ss+k)",
      "actions": [
       {
        "action_type": "link_click",
