@@ -1,83 +1,83 @@
 {
- "since": "2026-11-27",
- "until": "2026-12-03",
+ "since": "2026-11-28",
+ "until": "2026-12-04",
  "accounts": {
   "456254580008371": {
    "name": "홈앤힐 자사몰",
    "type": "own",
-   "rows": 852,
+   "rows": 855,
    "campaign_level": {
     "actions": {
-     "post_reaction": 34,
-     "post_engagement": 527,
-     "post_interaction_gross": 48,
-     "page_engagement": 527,
-     "post_interaction_net": 48,
-     "onsite_conversion.post_net_like": 34,
-     "link_click": 524,
-     "offsite_content_view_add_20_s_calls": 523,
-     "landing_page_view": 496,
-     "omni_landing_page_view": 496,
-     "onsite_web_view_content": 523,
-     "onsite_web_app_view_content": 523,
-     "view_content": 523,
-     "offsite_content_view_add_meta_leads": 523,
-     "omni_view_content": 523,
-     "offsite_conversion.fb_pixel_view_content": 523,
-     "omni_search": 51,
-     "offsite_search_add_meta_leads": 51,
-     "offsite_search_add_20_s_calls": 51,
-     "offsite_conversion.fb_pixel_search": 51,
-     "search": 51,
-     "add_to_cart": 136,
-     "offsite_conversion.fb_pixel_add_to_cart": 136,
-     "onsite_web_add_to_cart": 136,
-     "onsite_web_app_add_to_cart": 136,
-     "offsite_add_to_cart_add_20_s_calls": 136,
-     "omni_add_to_cart": 136,
-     "post": 15,
-     "offsite_complete_registration_add_meta_leads": 18,
+     "link_click": 530,
+     "offsite_content_view_add_20_s_calls": 532,
+     "landing_page_view": 502,
+     "omni_landing_page_view": 502,
+     "post_engagement": 533,
+     "page_engagement": 533,
+     "onsite_web_view_content": 532,
+     "onsite_web_app_view_content": 532,
+     "view_content": 532,
+     "offsite_content_view_add_meta_leads": 532,
+     "omni_view_content": 532,
+     "offsite_conversion.fb_pixel_view_content": 532,
+     "post_interaction_gross": 56,
+     "post_interaction_net": 56,
+     "post": 14,
+     "omni_search": 52,
+     "offsite_search_add_meta_leads": 52,
+     "offsite_search_add_20_s_calls": 52,
+     "offsite_conversion.fb_pixel_search": 52,
+     "add_to_cart": 142,
+     "offsite_conversion.fb_pixel_add_to_cart": 142,
+     "onsite_web_add_to_cart": 142,
+     "onsite_web_app_add_to_cart": 142,
+     "search": 52,
+     "offsite_add_to_cart_add_20_s_calls": 142,
+     "omni_add_to_cart": 142,
+     "initiate_checkout": 76,
+     "offsite_conversion.fb_pixel_initiate_checkout": 76,
+     "offsite_initiate_checkout_add_20_s_calls": 76,
+     "onsite_web_initiate_checkout": 76,
+     "omni_initiated_checkout": 76,
      "web_in_store_purchase": 44,
      "omni_purchase": 44,
-     "omni_complete_registration": 18,
-     "initiate_checkout": 73,
      "offsite_purchase_add_20_s_calls": 44,
      "offsite_conversion.fb_pixel_purchase": 44,
-     "offsite_conversion.fb_pixel_initiate_checkout": 73,
-     "offsite_initiate_checkout_add_20_s_calls": 73,
-     "offsite_conversion.fb_pixel_complete_registration": 18,
-     "offsite_complete_registration_add_20_s_calls": 18,
      "onsite_web_app_purchase": 44,
      "purchase": 44,
-     "complete_registration": 18,
      "web_app_in_store_purchase": 44,
-     "onsite_web_initiate_checkout": 73,
-     "omni_initiated_checkout": 73,
      "onsite_web_purchase": 44,
-     "onsite_conversion.post_unlike": 8,
-     "onsite_conversion.post_save": 11,
-     "onsite_conversion.post_net_save": 11
+     "offsite_complete_registration_add_meta_leads": 17,
+     "omni_complete_registration": 17,
+     "offsite_conversion.fb_pixel_complete_registration": 17,
+     "post_reaction": 36,
+     "offsite_complete_registration_add_20_s_calls": 17,
+     "onsite_conversion.post_unlike": 11,
+     "complete_registration": 17,
+     "onsite_conversion.post_net_like": 36,
+     "onsite_conversion.post_save": 18,
+     "onsite_conversion.post_net_save": 18
     },
     "action_values": {
-     "offsite_conversion.fb_pixel_view_content": 523,
-     "omni_view_content": 523,
-     "view_content": 523,
-     "onsite_web_view_content": 523,
-     "onsite_web_app_view_content": 523,
-     "onsite_web_app_add_to_cart": 136,
-     "onsite_web_add_to_cart": 136,
-     "offsite_conversion.fb_pixel_add_to_cart": 136,
-     "add_to_cart": 136,
-     "omni_add_to_cart": 136,
+     "offsite_conversion.fb_pixel_view_content": 532,
+     "omni_view_content": 532,
+     "view_content": 532,
+     "onsite_web_view_content": 532,
+     "onsite_web_app_view_content": 532,
+     "onsite_web_app_add_to_cart": 142,
+     "onsite_web_add_to_cart": 142,
+     "offsite_conversion.fb_pixel_add_to_cart": 142,
+     "add_to_cart": 142,
+     "omni_add_to_cart": 142,
+     "omni_initiated_checkout": 76,
+     "onsite_web_initiate_checkout": 76,
+     "offsite_conversion.fb_pixel_initiate_checkout": 76,
+     "initiate_checkout": 76,
      "onsite_web_app_purchase": 44,
-     "omni_initiated_checkout": 73,
-     "onsite_web_initiate_checkout": 73,
      "onsite_web_purchase": 44,
      "purchase": 44,
      "web_app_in_store_purchase": 44,
-     "offsite_conversion.fb_pixel_initiate_checkout": 73,
      "offsite_conversion.fb_pixel_purchase": 44,
-     "initiate_checkout": 73,
      "omni_purchase": 44,
      "web_in_store_purchase": 44,
      "omni_purchase_margin": 25
@@ -87,12 +87,28 @@
    },
    "samples": [
     {
-     "date_start": "2026-11-27",
-     "product_id": "200, 쉬어 로코 데이베드 어린이 저상형 침대 프레임 (ss/k)",
+     "date_start": "2026-11-28",
+     "product_id": "215, 쉬어 모에르 1/2/3인용 아쿠아텍스 생활발수 패브릭 소파 - 주식회사 홈앤힐",
      "actions": [
       {
+       "action_type": "omni_search",
+       "value": "0"
+      },
+      {
        "action_type": "link_click",
-       "value": "6"
+       "value": "16"
+      },
+      {
+       "action_type": "offsite_search_add_meta_leads",
+       "value": "2"
+      },
+      {
+       "action_type": "offsite_search_add_20_s_calls",
+       "value": "2"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_search",
+       "value": "0"
       },
       {
        "action_type": "add_to_cart",
@@ -104,27 +120,169 @@
       },
       {
        "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "5"
+       "value": "18"
       },
       {
        "action_type": "landing_page_view",
-       "value": "7"
+       "value": "17"
       },
       {
        "action_type": "omni_landing_page_view",
-       "value": "7"
+       "value": "17"
       },
       {
        "action_type": "post_engagement",
-       "value": "6"
+       "value": "16"
       },
       {
        "action_type": "page_engagement",
-       "value": "6"
+       "value": "16"
       },
       {
        "action_type": "onsite_web_view_content",
-       "value": "5"
+       "value": "18"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "2"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "18"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "2"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "18"
+      },
+      {
+       "action_type": "search",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_add_to_cart_add_20_s_calls",
+       "value": "2"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      }
+     ],
+     "action_values": [
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "318000"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "318000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "4394815"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "4394815"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      }
+     ],
+     "catalog_segment_actions": null,
+     "catalog_segment_value": null
+    },
+    {
+     "date_start": "2026-11-28",
+     "product_id": "24, 홈앤힐 푸린 호텔침대 저상형침대 프레임(ss/q/k/lk)",
+     "actions": [
+      {
+       "action_type": "omni_search",
+       "value": "0"
+      },
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_search_add_meta_leads",
+       "value": "2"
+      },
+      {
+       "action_type": "offsite_search_add_20_s_calls",
+       "value": "2"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_search",
+       "value": "0"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "2"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "2"
       },
       {
        "action_type": "onsite_web_add_to_cart",
@@ -132,7 +290,7 @@
       },
       {
        "action_type": "onsite_web_app_view_content",
-       "value": "5"
+       "value": "2"
       },
       {
        "action_type": "view_content",
@@ -144,7 +302,11 @@
       },
       {
        "action_type": "offsite_content_view_add_meta_leads",
-       "value": "5"
+       "value": "2"
+      },
+      {
+       "action_type": "search",
+       "value": "0"
       },
       {
        "action_type": "offsite_add_to_cart_add_20_s_calls",
@@ -166,11 +328,11 @@
      "action_values": [
       {
        "action_type": "onsite_web_app_add_to_cart",
-       "value": "359000"
+       "value": "219000"
       },
       {
        "action_type": "onsite_web_add_to_cart",
-       "value": "359000"
+       "value": "219000"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_view_content",
@@ -194,11 +356,11 @@
       },
       {
        "action_type": "onsite_web_view_content",
-       "value": "805370"
+       "value": "518000"
       },
       {
        "action_type": "onsite_web_app_view_content",
-       "value": "805370"
+       "value": "518000"
       },
       {
        "action_type": "omni_add_to_cart",
@@ -209,40 +371,489 @@
      "catalog_segment_value": null
     },
     {
-     "date_start": "2026-11-27",
-     "product_id": "226, 쉬어 베로 2/4인 생활발수 모듈 가죽소파",
+     "date_start": "2026-11-28",
+     "product_id": "265, ★연말결산★ 홈앤힐 로미 트윈 저상형 패밀리 침대 프레임 (ss+k)",
      "actions": [
       {
        "action_type": "link_click",
-       "value": "9"
+       "value": "10"
+      },
+      {
+       "action_type": "initiate_checkout",
+       "value": "0"
       },
       {
        "action_type": "add_to_cart",
        "value": "0"
       },
       {
+       "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_initiate_checkout_add_20_s_calls",
+       "value": "1"
+      },
+      {
        "action_type": "offsite_conversion.fb_pixel_add_to_cart",
        "value": "0"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "10"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "8"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "8"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "10"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "10"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "10"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "10"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_initiate_checkout",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_initiated_checkout",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "10"
+      },
+      {
+       "action_type": "offsite_add_to_cart_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      }
+     ],
+     "action_values": [
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "1139000"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "1139000"
+      },
+      {
+       "action_type": "omni_initiated_checkout",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_initiate_checkout",
+       "value": "1139000"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "5120407"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "5120407"
+      },
+      {
+       "action_type": "initiate_checkout",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      }
+     ],
+     "catalog_segment_actions": null,
+     "catalog_segment_value": null
+    }
+   ],
+   "campaign_level_purchases": 54.0,
+   "account_level_rows": 855,
+   "account_level_purchases": 54.0,
+   "account_level_value": 15248900
+  },
+  "1321099275646928": {
+   "name": "네이버 브랜드스토어 협력광고",
+   "type": "collab",
+   "rows": 550,
+   "campaign_level": {
+    "actions": {
+     "link_click": 441,
+     "initiate_checkout": 14,
+     "offsite_conversion.fb_pixel_initiate_checkout": 14,
+     "offsite_initiate_checkout_add_20_s_calls": 14,
+     "landing_page_view": 361,
+     "omni_landing_page_view": 406,
+     "post_engagement": 443,
+     "page_engagement": 443,
+     "onsite_web_initiate_checkout": 14,
+     "omni_initiated_checkout": 14,
+     "app_site_visit": 212,
+     "post_reaction": 62,
+     "post_interaction_gross": 80,
+     "post_interaction_net": 81,
+     "onsite_conversion.post_net_like": 63,
+     "onsite_conversion.post_unlike": 29,
+     "post": 10,
+     "onsite_conversion.post_save": 17,
+     "onsite_conversion.post_net_save": 17,
+     "onsite_conversion.messaging_conversation_started_7d": 3,
+     "onsite_conversion.messaging_block": 1,
+     "onsite_conversion.total_messaging_connection": 2,
+     "onsite_conversion.messaging_first_reply": 2
+    },
+    "action_values": {},
+    "catalog_segment_actions": {
+     "onsite_app_add_to_cart": 14,
+     "omni_view_content": 415,
+     "offsite_conversion.fb_pixel_add_to_cart": 73,
+     "view_content": 415,
+     "onsite_app_view_content": 163,
+     "add_to_cart": 84,
+     "app_custom_event.fb_mobile_content_view": 163,
+     "offsite_conversion.fb_pixel_view_content": 407,
+     "app_custom_event.fb_mobile_add_to_cart": 14,
+     "omni_add_to_cart": 84,
+     "purchase": 11,
+     "omni_purchase": 11,
+     "offsite_conversion.fb_pixel_purchase": 9,
+     "onsite_app_purchase": 2,
+     "app_custom_event.fb_mobile_purchase": 2
+    },
+    "catalog_segment_value": {
+     "onsite_app_add_to_cart": 14,
+     "omni_view_content": 415,
+     "offsite_conversion.fb_pixel_add_to_cart": 73,
+     "view_content": 415,
+     "onsite_app_view_content": 163,
+     "add_to_cart": 84,
+     "app_custom_event.fb_mobile_content_view": 163,
+     "offsite_conversion.fb_pixel_view_content": 407,
+     "app_custom_event.fb_mobile_add_to_cart": 14,
+     "omni_add_to_cart": 84,
+     "purchase": 11,
+     "omni_purchase": 11,
+     "offsite_conversion.fb_pixel_purchase": 9,
+     "onsite_app_purchase": 2,
+     "app_custom_event.fb_mobile_purchase": 2
+    }
+   },
+   "samples": [
+    {
+     "date_start": "2026-11-28",
+     "product_id": "10933310996, 홈앤힐 아루 트윈 저상형 패밀리 침대 프레임 라운드형 (SS+K)",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "8"
+      },
+      {
+       "action_type": "initiate_checkout",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_initiate_checkout",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_initiate_checkout_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "8"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "8"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "8"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "8"
+      },
+      {
+       "action_type": "onsite_web_initiate_checkout",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_initiated_checkout",
+       "value": "1"
+      }
+     ],
+     "action_values": null,
+     "catalog_segment_actions": [
+      {
+       "action_type": "onsite_app_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "50"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "50"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "9"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "2"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "9"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "41"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "2"
+      }
+     ],
+     "catalog_segment_value": [
+      {
+       "action_type": "onsite_app_add_to_cart",
+       "value": "1344000"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "27626000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "448000"
+      },
+      {
+       "action_type": "view_content",
+       "value": "27626000"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "4056000"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "1792000"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "4056000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "23570000"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_add_to_cart",
+       "value": "1344000"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "1792000"
+      }
+     ]
+    },
+    {
+     "date_start": "2026-11-28",
+     "product_id": "10977926905, 홈앤힐 아루 저상형 침대프레임 데이베드 라운드형 슈퍼싱글",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "5"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "5"
+      },
+      {
+       "action_type": "app_site_visit",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "6"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "5"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "5"
+      }
+     ],
+     "action_values": null,
+     "catalog_segment_actions": [
+      {
+       "action_type": "omni_view_content",
+       "value": "17"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "17"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "16"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "1"
+      }
+     ],
+     "catalog_segment_value": [
+      {
+       "action_type": "omni_view_content",
+       "value": "6069000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "448000"
+      },
+      {
+       "action_type": "view_content",
+       "value": "6069000"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "569000"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "448000"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "569000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "5500000"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "448000"
+      }
+     ]
+    },
+    {
+     "date_start": "2026-11-28",
+     "product_id": "11443543986, 홈앤힐 하모 원목 데이베드 아기침대 하이가드 슈퍼싱글",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "6"
       },
       {
        "action_type": "post_reaction",
        "value": "1"
       },
       {
-       "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "11"
-      },
-      {
        "action_type": "landing_page_view",
-       "value": "9"
+       "value": "4"
       },
       {
        "action_type": "omni_landing_page_view",
-       "value": "9"
+       "value": "4"
       },
       {
        "action_type": "post_engagement",
-       "value": "10"
+       "value": "7"
       },
       {
        "action_type": "post_interaction_gross",
@@ -250,355 +861,38 @@
       },
       {
        "action_type": "page_engagement",
-       "value": "10"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "11"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "1"
+       "value": "7"
       },
       {
        "action_type": "post_interaction_net",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "11"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
        "value": "1"
       },
       {
        "action_type": "onsite_conversion.post_net_like",
        "value": "1"
-      },
+      }
+     ],
+     "action_values": null,
+     "catalog_segment_actions": [
       {
-       "action_type": "offsite_content_view_add_meta_leads",
+       "action_type": "omni_view_content",
        "value": "11"
       },
       {
-       "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      }
-     ],
-     "action_values": [
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "139000"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "139000"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "2694250"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "2694250"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      }
-     ],
-     "catalog_segment_actions": null,
-     "catalog_segment_value": null
-    },
-    {
-     "date_start": "2026-11-27",
-     "product_id": "265, ★연말결산★ 홈앤힐 로미 트윈 저상형 패밀리 침대 프레임 (ss+k)",
-     "actions": [
-      {
-       "action_type": "link_click",
-       "value": "8"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "10"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "8"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "8"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "8"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "8"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "10"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "10"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "offsite_content_view_add_meta_leads",
-       "value": "10"
-      },
-      {
-       "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      }
-     ],
-     "action_values": [
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "599000"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "599000"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "3657800"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "3657800"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      }
-     ],
-     "catalog_segment_actions": null,
-     "catalog_segment_value": null
-    }
-   ],
-   "campaign_level_purchases": 56.0,
-   "account_level_rows": 852,
-   "account_level_purchases": 56.0,
-   "account_level_value": 15436600
-  },
-  "1321099275646928": {
-   "name": "네이버 브랜드스토어 협력광고",
-   "type": "collab",
-   "rows": 547,
-   "campaign_level": {
-    "actions": {
-     "link_click": 446,
-     "landing_page_view": 363,
-     "app_site_visit": 220,
-     "omni_landing_page_view": 409,
-     "post_engagement": 449,
-     "page_engagement": 449,
-     "post_interaction_gross": 83,
-     "post_interaction_net": 84,
-     "onsite_conversion.post_save": 20,
-     "onsite_conversion.post_net_save": 20,
-     "post_reaction": 63,
-     "onsite_conversion.post_unlike": 31,
-     "onsite_conversion.post_net_like": 64,
-     "onsite_conversion.messaging_block": 2,
-     "initiate_checkout": 14,
-     "offsite_conversion.fb_pixel_initiate_checkout": 14,
-     "offsite_initiate_checkout_add_20_s_calls": 14,
-     "onsite_web_initiate_checkout": 14,
-     "omni_initiated_checkout": 14,
-     "post": 10,
-     "onsite_conversion.messaging_conversation_started_7d": 3,
-     "onsite_conversion.total_messaging_connection": 2,
-     "onsite_conversion.messaging_first_reply": 2
-    },
-    "action_values": {},
-    "catalog_segment_actions": {
-     "omni_view_content": 415,
-     "offsite_conversion.fb_pixel_add_to_cart": 74,
-     "view_content": 415,
-     "onsite_app_view_content": 160,
-     "add_to_cart": 83,
-     "app_custom_event.fb_mobile_content_view": 160,
-     "offsite_conversion.fb_pixel_view_content": 407,
-     "omni_add_to_cart": 83,
-     "onsite_app_add_to_cart": 15,
-     "onsite_app_purchase": 3,
-     "purchase": 13,
-     "omni_purchase": 13,
-     "app_custom_event.fb_mobile_purchase": 3,
-     "app_custom_event.fb_mobile_add_to_cart": 15,
-     "offsite_conversion.fb_pixel_purchase": 10
-    },
-    "catalog_segment_value": {
-     "omni_view_content": 415,
-     "offsite_conversion.fb_pixel_add_to_cart": 74,
-     "view_content": 415,
-     "onsite_app_view_content": 160,
-     "add_to_cart": 83,
-     "app_custom_event.fb_mobile_content_view": 160,
-     "offsite_conversion.fb_pixel_view_content": 407,
-     "omni_add_to_cart": 83,
-     "onsite_app_add_to_cart": 15,
-     "onsite_app_purchase": 3,
-     "purchase": 13,
-     "omni_purchase": 13,
-     "app_custom_event.fb_mobile_purchase": 3,
-     "app_custom_event.fb_mobile_add_to_cart": 15,
-     "offsite_conversion.fb_pixel_purchase": 10
-    }
-   },
-   "samples": [
-    {
-     "date_start": "2026-11-27",
-     "product_id": "10933310996, 홈앤힐 아루 트윈 저상형 패밀리 침대 프레임 라운드형 (SS+K)",
-     "actions": [
-      {
-       "action_type": "link_click",
-       "value": "9"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "8"
-      },
-      {
-       "action_type": "app_site_visit",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "9"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "9"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "9"
-      }
-     ],
-     "action_values": null,
-     "catalog_segment_actions": [
-      {
-       "action_type": "omni_view_content",
-       "value": "49"
-      },
-      {
        "action_type": "offsite_conversion.fb_pixel_add_to_cart",
        "value": "2"
       },
       {
        "action_type": "view_content",
-       "value": "49"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "3"
+       "value": "11"
       },
       {
        "action_type": "add_to_cart",
        "value": "2"
       },
       {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "3"
-      },
-      {
        "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "46"
+       "value": "11"
       },
       {
        "action_type": "omni_add_to_cart",
@@ -608,319 +902,61 @@
      "catalog_segment_value": [
       {
        "action_type": "omni_view_content",
-       "value": "25216500"
+       "value": "5627000"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "896000"
+       "value": "1068000"
       },
       {
        "action_type": "view_content",
-       "value": "25216500"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "1366000"
+       "value": "5627000"
       },
       {
        "action_type": "add_to_cart",
-       "value": "896000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "1366000"
+       "value": "1068000"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "23850500"
+       "value": "5627000"
       },
       {
        "action_type": "omni_add_to_cart",
-       "value": "896000"
-      }
-     ]
-    },
-    {
-     "date_start": "2026-11-27",
-     "product_id": "10977926905, 홈앤힐 아루 저상형 침대프레임 데이베드 라운드형 슈퍼싱글",
-     "actions": [
-      {
-       "action_type": "link_click",
-       "value": "10"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "5"
-      },
-      {
-       "action_type": "app_site_visit",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "6"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "10"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "10"
-      }
-     ],
-     "action_values": null,
-     "catalog_segment_actions": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "31"
-      },
-      {
-       "action_type": "onsite_app_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "view_content",
-       "value": "31"
-      },
-      {
-       "action_type": "purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "2"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "2"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "29"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "2"
-      }
-     ],
-     "catalog_segment_value": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "418000"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "7829000"
-      },
-      {
-       "action_type": "onsite_app_purchase",
-       "value": "209000"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "128000"
-      },
-      {
-       "action_type": "view_content",
-       "value": "7829000"
-      },
-      {
-       "action_type": "purchase",
-       "value": "209000"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "209000"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "628000"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "546000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_purchase",
-       "value": "209000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "628000"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "7201000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "418000"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "546000"
-      }
-     ]
-    },
-    {
-     "date_start": "2026-11-27",
-     "product_id": "11017588860, 홈앤힐 휴고LED 데이베드 저상형 아기침대 패브릭 슈퍼싱글",
-     "actions": [
-      {
-       "action_type": "link_click",
-       "value": "1"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "2"
-      },
-      {
-       "action_type": "post_interaction_gross",
-       "value": "1"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "2"
-      },
-      {
-       "action_type": "post_interaction_net",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_conversion.post_save",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_conversion.post_net_save",
-       "value": "1"
-      }
-     ],
-     "action_values": null,
-     "catalog_segment_actions": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "2"
-      },
-      {
-       "action_type": "view_content",
-       "value": "2"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "2"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "2"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "1"
-      }
-     ],
-     "catalog_segment_value": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "1467000"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "1138000"
-      },
-      {
-       "action_type": "view_content",
-       "value": "1138000"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "1138000"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "1467000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "1138000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "1467000"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "1467000"
+       "value": "1068000"
       }
      ]
     }
    ],
-   "campaign_level_purchases": 16.0,
-   "account_level_rows": 508,
-   "account_level_purchases": 16.0,
-   "account_level_value": 7926000,
-   "ad_level_rows": 2490,
-   "ad_level_rows_with_segment": 722,
-   "ad_level_purchases": 16.0
+   "campaign_level_purchases": 13.0,
+   "account_level_rows": 514,
+   "account_level_purchases": 13.0,
+   "account_level_value": 6579000,
+   "ad_level_rows": 2443,
+   "ad_level_rows_with_segment": 696,
+   "ad_level_purchases": 13.0
   },
   "756914043795163": {
    "name": "오늘의집 협력광고",
    "type": "collab",
-   "rows": 695,
+   "rows": 638,
    "campaign_level": {
     "actions": {
-     "app_site_visit": 277,
-     "omni_landing_page_view": 429,
-     "link_click": 441,
-     "landing_page_view": 407,
-     "post_engagement": 441,
-     "page_engagement": 441,
-     "post_interaction_gross": 67,
-     "post_interaction_net": 67,
-     "onsite_conversion.post_save": 20,
-     "onsite_conversion.post_net_save": 20,
+     "link_click": 419,
+     "landing_page_view": 379,
+     "app_site_visit": 276,
+     "omni_landing_page_view": 406,
+     "post_engagement": 419,
+     "page_engagement": 419,
+     "post_interaction_gross": 68,
+     "post_interaction_net": 68,
+     "post": 6,
+     "onsite_conversion.post_save": 21,
+     "onsite_conversion.post_net_save": 21,
      "post_reaction": 48,
-     "onsite_conversion.post_unlike": 23,
+     "onsite_conversion.post_unlike": 21,
      "onsite_conversion.post_net_like": 48,
      "video_view": 63,
-     "post": 6,
-     "app_store_visit": 3,
+     "app_store_visit": 4,
      "offsite_complete_registration_add_meta_leads": 2,
      "omni_complete_registration": 2,
      "offsite_conversion.fb_pixel_complete_registration": 2,
@@ -930,187 +966,278 @@
     },
     "action_values": {},
     "catalog_segment_actions": {
-     "omni_view_content": 580,
-     "view_content": 580,
-     "onsite_app_view_content": 488,
-     "app_custom_event.fb_mobile_content_view": 488,
-     "offsite_conversion.fb_pixel_view_content": 378,
-     "onsite_app_add_to_cart": 239,
-     "onsite_app_purchase": 83,
-     "purchase": 93,
-     "omni_purchase": 93,
-     "add_to_cart": 271,
-     "app_custom_event.fb_mobile_purchase": 83,
-     "app_custom_event.fb_mobile_add_to_cart": 239,
-     "omni_add_to_cart": 271,
-     "offsite_conversion.fb_pixel_add_to_cart": 74,
-     "offsite_conversion.fb_pixel_purchase": 12
+     "omni_view_content": 546,
+     "view_content": 546,
+     "onsite_app_view_content": 470,
+     "app_custom_event.fb_mobile_content_view": 470,
+     "offsite_conversion.fb_pixel_view_content": 357,
+     "onsite_app_add_to_cart": 225,
+     "add_to_cart": 256,
+     "app_custom_event.fb_mobile_add_to_cart": 225,
+     "omni_add_to_cart": 256,
+     "onsite_app_purchase": 79,
+     "purchase": 90,
+     "omni_purchase": 90,
+     "app_custom_event.fb_mobile_purchase": 79,
+     "offsite_conversion.fb_pixel_add_to_cart": 75,
+     "offsite_conversion.fb_pixel_purchase": 13
     },
     "catalog_segment_value": {
-     "omni_view_content": 580,
-     "view_content": 580,
-     "onsite_app_view_content": 488,
-     "app_custom_event.fb_mobile_content_view": 488,
-     "offsite_conversion.fb_pixel_view_content": 378,
-     "onsite_app_add_to_cart": 239,
-     "onsite_app_purchase": 83,
-     "purchase": 93,
-     "omni_purchase": 93,
-     "add_to_cart": 271,
-     "app_custom_event.fb_mobile_purchase": 83,
-     "app_custom_event.fb_mobile_add_to_cart": 239,
-     "omni_add_to_cart": 271,
-     "offsite_conversion.fb_pixel_add_to_cart": 74,
-     "offsite_conversion.fb_pixel_purchase": 12
+     "omni_view_content": 546,
+     "view_content": 546,
+     "onsite_app_view_content": 470,
+     "app_custom_event.fb_mobile_content_view": 470,
+     "offsite_conversion.fb_pixel_view_content": 357,
+     "onsite_app_add_to_cart": 225,
+     "add_to_cart": 256,
+     "app_custom_event.fb_mobile_add_to_cart": 225,
+     "omni_add_to_cart": 256,
+     "onsite_app_purchase": 79,
+     "purchase": 90,
+     "omni_purchase": 90,
+     "app_custom_event.fb_mobile_purchase": 79,
+     "offsite_conversion.fb_pixel_add_to_cart": 75,
+     "offsite_conversion.fb_pixel_purchase": 13
     }
    },
    "samples": [
     {
-     "date_start": "2026-11-27",
-     "product_id": "3415754, 구스 스윙 패브릭 모듈 소파 3/4인(크림화이트/블랙네이비)",
+     "date_start": "2026-11-28",
+     "product_id": "3144450, 아루 트윈 저상형 엣지/라운드형 패밀리 침대 프레임 SS+K(SS+SS/K+K)",
      "actions": [
       {
        "action_type": "link_click",
-       "value": "33"
+       "value": "5"
       },
       {
        "action_type": "landing_page_view",
-       "value": "18"
+       "value": "1"
       },
       {
        "action_type": "app_site_visit",
-       "value": "23"
+       "value": "3"
       },
       {
        "action_type": "omni_landing_page_view",
-       "value": "41"
+       "value": "4"
       },
       {
        "action_type": "post_engagement",
-       "value": "33"
+       "value": "5"
       },
       {
        "action_type": "page_engagement",
-       "value": "33"
+       "value": "5"
       }
      ],
      "action_values": null,
      "catalog_segment_actions": [
       {
        "action_type": "onsite_app_add_to_cart",
-       "value": "12"
+       "value": "2"
       },
       {
        "action_type": "omni_view_content",
-       "value": "184"
-      },
-      {
-       "action_type": "onsite_app_purchase",
-       "value": "1"
+       "value": "68"
       },
       {
        "action_type": "view_content",
-       "value": "184"
-      },
-      {
-       "action_type": "purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "1"
+       "value": "68"
       },
       {
        "action_type": "onsite_app_view_content",
-       "value": "176"
+       "value": "68"
       },
       {
        "action_type": "add_to_cart",
-       "value": "12"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_purchase",
-       "value": "1"
+       "value": "2"
       },
       {
        "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "176"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "8"
+       "value": "68"
       },
       {
        "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "12"
+       "value": "2"
       },
       {
        "action_type": "omni_add_to_cart",
-       "value": "12"
+       "value": "2"
       }
      ],
      "catalog_segment_value": [
       {
        "action_type": "onsite_app_add_to_cart",
-       "value": "5128000"
+       "value": "806000"
       },
       {
        "action_type": "omni_view_content",
-       "value": "63447539"
-      },
-      {
-       "action_type": "onsite_app_purchase",
-       "value": "199000"
+       "value": "20287610"
       },
       {
        "action_type": "view_content",
-       "value": "63447539"
-      },
-      {
-       "action_type": "purchase",
-       "value": "199000"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "199000"
+       "value": "20287610"
       },
       {
        "action_type": "onsite_app_view_content",
-       "value": "61285539"
+       "value": "20287610"
       },
       {
        "action_type": "add_to_cart",
-       "value": "5128000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_purchase",
-       "value": "199000"
+       "value": "806000"
       },
       {
        "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "61285539"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "2162000"
+       "value": "20287610"
       },
       {
        "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "5128000"
+       "value": "806000"
       },
       {
        "action_type": "omni_add_to_cart",
-       "value": "5128000"
+       "value": "806000"
       }
      ]
     },
     {
-     "date_start": "2026-11-27",
+     "date_start": "2026-11-28",
+     "product_id": "3436882, [오늘의집 단독] 차바우 원목 수납 포세린 세라믹 식탁 테이블 4인 6인 1400 1800",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "8"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "6"
+      },
+      {
+       "action_type": "app_site_visit",
+       "value": "9"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "15"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "8"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "8"
+      }
+     ],
+     "action_values": null,
+     "catalog_segment_actions": [
+      {
+       "action_type": "onsite_app_add_to_cart",
+       "value": "3"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "42"
+      },
+      {
+       "action_type": "onsite_app_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "42"
+      },
+      {
+       "action_type": "purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "42"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "3"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "42"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_add_to_cart",
+       "value": "3"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "3"
+      }
+     ],
+     "catalog_segment_value": [
+      {
+       "action_type": "onsite_app_add_to_cart",
+       "value": "687000"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "11207800"
+      },
+      {
+       "action_type": "onsite_app_purchase",
+       "value": "99000"
+      },
+      {
+       "action_type": "view_content",
+       "value": "11207800"
+      },
+      {
+       "action_type": "purchase",
+       "value": "99000"
+      },
+      {
+       "action_type": "omni_purchase",
+       "value": "99000"
+      },
+      {
+       "action_type": "onsite_app_view_content",
+       "value": "11207800"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "687000"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_purchase",
+       "value": "99000"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_content_view",
+       "value": "11207800"
+      },
+      {
+       "action_type": "app_custom_event.fb_mobile_add_to_cart",
+       "value": "687000"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "687000"
+      }
+     ]
+    },
+    {
+     "date_start": "2026-11-28",
      "product_id": "3439391, 의자 3+1 -포바우 원목 세라믹식탁 1400/1800",
      "actions": [
       {
        "action_type": "link_click",
-       "value": "6"
+       "value": "10"
       },
       {
        "action_type": "landing_page_view",
@@ -1118,30 +1245,26 @@
       },
       {
        "action_type": "app_site_visit",
-       "value": "6"
+       "value": "7"
       },
       {
        "action_type": "omni_landing_page_view",
-       "value": "9"
+       "value": "10"
       },
       {
        "action_type": "post_engagement",
-       "value": "6"
+       "value": "10"
       },
       {
        "action_type": "page_engagement",
-       "value": "6"
+       "value": "10"
       }
      ],
      "action_values": null,
      "catalog_segment_actions": [
       {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "3"
-      },
-      {
        "action_type": "omni_view_content",
-       "value": "84"
+       "value": "45"
       },
       {
        "action_type": "onsite_app_purchase",
@@ -1149,7 +1272,7 @@
       },
       {
        "action_type": "view_content",
-       "value": "84"
+       "value": "45"
       },
       {
        "action_type": "purchase",
@@ -1161,11 +1284,7 @@
       },
       {
        "action_type": "onsite_app_view_content",
-       "value": "83"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "3"
+       "value": "43"
       },
       {
        "action_type": "app_custom_event.fb_mobile_purchase",
@@ -1173,29 +1292,17 @@
       },
       {
        "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "83"
+       "value": "43"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "1"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "3"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "3"
+       "value": "2"
       }
      ],
      "catalog_segment_value": [
       {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "599700"
-      },
-      {
        "action_type": "omni_view_content",
-       "value": "19551200"
+       "value": "8839200"
       },
       {
        "action_type": "onsite_app_purchase",
@@ -1203,7 +1310,7 @@
       },
       {
        "action_type": "view_content",
-       "value": "19551200"
+       "value": "8839200"
       },
       {
        "action_type": "purchase",
@@ -1215,11 +1322,7 @@
       },
       {
        "action_type": "onsite_app_view_content",
-       "value": "19351300"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "599700"
+       "value": "8631200"
       },
       {
        "action_type": "app_custom_event.fb_mobile_purchase",
@@ -1227,129 +1330,22 @@
       },
       {
        "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "19351300"
+       "value": "8631200"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "199900"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "599700"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "599700"
-      }
-     ]
-    },
-    {
-     "date_start": "2026-11-27",
-     "product_id": "3441595, 쿠폰가 469,000원ㅣ하모 원목 데이베드 슈퍼싱글 (안전가드 증정 이벤트)",
-     "actions": [
-      {
-       "action_type": "link_click",
-       "value": "4"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "2"
-      },
-      {
-       "action_type": "app_site_visit",
-       "value": "4"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "6"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "4"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "4"
-      }
-     ],
-     "action_values": null,
-     "catalog_segment_actions": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "62"
-      },
-      {
-       "action_type": "view_content",
-       "value": "62"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "62"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "62"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "2"
-      }
-     ],
-     "catalog_segment_value": [
-      {
-       "action_type": "onsite_app_add_to_cart",
-       "value": "998000"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "21232289"
-      },
-      {
-       "action_type": "view_content",
-       "value": "21232289"
-      },
-      {
-       "action_type": "onsite_app_view_content",
-       "value": "21232289"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "998000"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_content_view",
-       "value": "21232289"
-      },
-      {
-       "action_type": "app_custom_event.fb_mobile_add_to_cart",
-       "value": "998000"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "998000"
+       "value": "208000"
       }
      ]
     }
    ],
-   "campaign_level_purchases": 174.0,
+   "campaign_level_purchases": 176.0,
    "account_level_rows": 350,
-   "account_level_purchases": 174.0,
-   "account_level_value": 36949300,
-   "ad_level_rows": 1926,
-   "ad_level_rows_with_segment": 1342,
-   "ad_level_purchases": 174.0
+   "account_level_purchases": 176.0,
+   "account_level_value": 37304400,
+   "ad_level_rows": 1854,
+   "ad_level_rows_with_segment": 1295,
+   "ad_level_purchases": 176.0
   },
   "4158809747668597": {
    "name": "CJ온스타일 협력광고",
